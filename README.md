@@ -1,27 +1,44 @@
 # Ananyaja Debadipta
 ### Independent Data Analysis Researcher & Technical Writer
 
-> "I help people make sense of data, code, and technical documentation. Whether you are building a Python script, cleaning up an exploratory data analysis pipeline, or trying to explain a complex technical system clearly, I am here to help. I believe in honest, straightforward work and clear communication."
-
-Welcome to my professional GitHub profile. I am an independent researcher and technical writer focused on data analysis, Python scripting, numerical computing, and instrumentation systems. 
-
-My work centers on building practical, verifiable proof-of-concept repositories—ranging from clinical exploratory data analysis (EDA) pipelines and numerical optimization models to system inspection utilities and technical documentation.
+Welcome to my technical portfolio. Here I publish deterministic Python & SQL data-cleaning pipelines, exploratory data analysis (EDA) projects, Bash/Linux automation utilities, and practical technical tutorials focused on data science and numerical computing.
 
 ---
 
-## 🛠️ Core Technical Stack
-- **Languages & Scripting:** Python, SQL, C
-- **Data Science & Analytics:** Pandas, NumPy, Scikit-Learn, Seaborn, Matplotlib, DuckDB, SQLite
-- **Workflows & Environments:** Git, GitHub, Google Colab, Jupyter Notebooks, Linux Terminal
-- **Core Domains:** Data Analysis, Numerical Methods, Technical Documentation, Instrumentation Systems
+## 🛠️ Core Tech Stack & Tools
+- **Languages & Scripting:** Python, SQL, Bash / Shell Scripting, C
+- **Data Cleaning & Analysis:** Pandas, NumPy, Scikit-Learn, Seaborn, Matplotlib, DuckDB, SQLite, MySQL
+- **Environments & Workflows:** Linux Terminal, Jupyter Notebooks (`.ipynb`), Google Colab, Spyder, Git / GitHub
+- **Core Domains:** Deterministic Data Cleaning, Exploratory Data Analysis (EDA), Command-Line Automation, Technical Writing
 
 ---
 
-## 📂 Featured Repositories & Proof of Work
-- **[migraine-clinical-eda-ml](https://github.com/ananyaja/migraine-clinical-eda-ml):** An exploratory data analysis and machine learning classification project analyzing clinical neurological patterns using Python and SQL.
-- **[calculus-and-optimization-python](https://github.com/ananyaja/calculus-and-optimization-python):** Python implementations of single-variable calculus concepts, numerical integration, and optimization algorithms.
-- **[battery-ewaste-lifecycle-tracker](https://github.com/ananyaja/battery-ewaste-lifecycle-tracker):** Python inventory logging scripts and automated metrics tracking for e-waste triage and circular economy workflows.
-- **[linux-system-inspection-and-automation](https://github.com/ananyaja/linux-system-inspection-and-automation):** Shell automation scripts and Python utilities for Linux system telemetry and environment inspection.
+## 📂 Featured Projects & Repositories
+
+### 1. [Clean Data Pipeline](https://github.com/ananyaja/clean-data-pipeline)
+- **Description:** Deterministic data cleaning and validation workflows using Python (Pandas) and SQL to standardise messy datasets into reproducible, analysis-ready tables.
+- **Key Tools:** Python, Pandas, SQL
+
+### 2. [Linux System Inspection & Automation](https://github.com/ananyaja/linux-system-inspection-and-automation)
+- **Description:** Practical Python and Bash command-line utilities for daily system inspection, file automation, and lightweight terminal workflows.
+- **Key Tools:** Bash, Python, Linux Terminal
+
+### 3. [Migraine Clinical EDA & Machine Learning](https://github.com/ananyaja/migraine-clinical-eda-ml)
+- **Description:** An end-to-end clinical data science pipeline analysing neurological migraine patterns, featuring SQL wrangling, exploratory data analysis, and classification models.
+- **Key Tools:** Python, Pandas, Seaborn, Scikit-Learn, SQL
+
+### 4. [Calculus & Optimization in Python](https://github.com/ananyaja/calculus-and-optimization-python)
+- **Description:** Structured Python scripts exploring calculus, optimisation, and numerical methods, including gradient descent visualisations and numerical integration.
+- **Key Tools:** Python, NumPy, SciPy, Matplotlib
+
+### 5. [Battery E-Waste Lifecycle Tracker](https://github.com/ananyaja/battery-ewaste-lifecycle-tracker)
+- **Description:** A Python toolkit for battery inventory logging, e-waste triage, and environmental impact visualisation.
+- **Key Tools:** Python, Pandas, Matplotlib
 
 ---
-📬 **Professional Focus:** Available for freelance technical content writing, documentation structuring, and data analysis tasks.
+
+## 📝 Technical Articles & Publications
+- **Medium & Blogspot (`shortnminimalist.blogspot.com`):** Practical, step-by-step tutorials on Python & Linux automation, command-line workflows, and measurement concepts (including *Planetarium: Measuring the Cosmos from Earth*).
+
+---
+📬 **Contact & Connect:** Available for remote freelance data cleaning (Python/SQL), lightweight automation scripts, and technical writing — reach out via GitHub or `[ananyaja19@gmail.com]`.
