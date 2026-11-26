@@ -41,4 +41,4 @@ Welcome to my technical portfolio. Here I publish deterministic Python & SQL dat
 - **Medium & Blogspot (`shortnminimalist.blogspot.com`):** Practical, step-by-step tutorials on Python & Linux automation, command-line workflows, and measurement concepts (including *Planetarium: Measuring the Cosmos from Earth*).
 
 ---
-📬 **Contact & Connect:** Available for remote freelance data cleaning (Python/SQL), lightweight automation scripts, and technical writing — reach out via GitHub or `[ananyaja19@gmail.com]`.
+📬 **Contact & Connect:** Available for remote freelance data cleaning (Python/SQL), lightweight automation scripts, and technical writing — reach out via GitHub or `ananyaja19@gmail.com`.
