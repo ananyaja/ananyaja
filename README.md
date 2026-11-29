@@ -11,11 +11,6 @@ Welcome to my technical portfolio. Here I publish deterministic Python & SQL dat
 
 ---
 
-
-## 🛠️ Core Tech Stack & Tools
-- **Languages & Scripting:** Python, SQL, Bash / Shell Scripting, C
-- **Data Cleaning & Analysis:** Pandas, NumPy, Scikit-Learn, Seaborn, Matplotlib, DuckDB, SQLite, MySQL
-=======
 ## Core Tech Stack & Tools
 - **Languages & Scripting:** Python, SQL, Bash / Shell Scripting, C
 - **Data Cleaning & Analysis:** Pandas, NumPy, Scikit-Learn, Seaborn, Matplotlib, DuckDB, SQLite, MySQL
@@ -27,26 +22,6 @@ Welcome to my technical portfolio. Here I publish deterministic Python & SQL dat
 ---
 
 ## 📂 Featured Projects & Repositories
-
-### 1. [Clean Data Pipeline](https://github.com/ananyaja/clean-data-pipeline)
-- **Description:** Deterministic data cleaning and validation workflows using Python (Pandas) and SQL to standardise messy datasets into reproducible, analysis-ready tables.
-- **Key Tools:** Python, Pandas, SQL
-
-### 2. [Linux System Inspection & Automation](https://github.com/ananyaja/linux-system-inspection-and-automation)
-- **Description:** Practical Python and Bash command-line utilities for daily system inspection, file automation, and lightweight terminal workflows.
-- **Key Tools:** Bash, Python, Linux Terminal
-
-### 3. [Migraine Clinical EDA & Machine Learning](https://github.com/ananyaja/migraine-clinical-eda-ml)
-- **Description:** An end-to-end clinical data science pipeline analysing neurological migraine patterns, featuring SQL wrangling, exploratory data analysis, and classification models.
-- **Key Tools:** Python, Pandas, Seaborn, Scikit-Learn, SQL
-
-### 4. [Calculus & Optimization in Python](https://github.com/ananyaja/calculus-and-optimization-python)
-- **Description:** Structured Python scripts exploring calculus, optimisation, and numerical methods, including gradient descent visualisations and numerical integration.
-- **Key Tools:** Python, NumPy, SciPy, Matplotlib
-
-### 5. [Battery E-Waste Lifecycle Tracker](https://github.com/ananyaja/battery-ewaste-lifecycle-tracker)
-=======
-## Featured Projects & Repositories
 
 ### 1. [Markdown Conversion Utilities](https://github.com/ananyaja/markdown-conversion-utilities)
 - **Live Web App:** [https://ananyaja.github.io/markdown-conversion-utilities/](https://ananyaja.github.io/markdown-conversion-utilities/)
