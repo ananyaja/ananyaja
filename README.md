@@ -1,4 +1,8 @@
 # Ananyaja Debadipta
+
+[![Python 3.7+](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 ### Independent Data Analysis Researcher & Technical Writer
 
 Welcome to my technical portfolio. Here I publish deterministic Python & SQL data-cleaning pipelines, exploratory data analysis (EDA) projects, Bash/Linux automation utilities, and practical technical tutorials focused on data science and numerical computing.
