@@ -1,9 +1,5 @@
 # Ananyaja Debadipta
 
-
-[![Python 3.7+](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-=======
 [![Python](https://img.shields.io/badge/Python-3.7%2B-blue.svg)](https://www.python.org/)
 [![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20DuckDB%20%7C%20MySQL-lightgrey.svg)](#core-tech-stack--tools)
 [![Linux](https://img.shields.io/badge/Automation-Bash%20%7C%20Linux-orange.svg)](#core-tech-stack--tools)
