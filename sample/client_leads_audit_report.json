@@ -1,0 +1,32 @@
+{
+  "dataset": "client_leads",
+  "audited_at_utc": "2026-12-15 14:42 UTC",
+  "initial_rows": 30,
+  "initial_columns": 7,
+  "text_flags": {
+    "invalid_email_count": 4,
+    "invalid_phone_count": 2,
+    "all_caps_full_name": 11,
+    "all_caps_city": 12
+  },
+  "custom_regex_flags": {
+    "lead_id.flag_invalid_lead_id_format": 1
+  },
+  "numeric_diagnostics": {
+    "deal_value": {
+      "count": 30,
+      "mean": 52783.3333,
+      "median": 39750.0,
+      "std": 82709.9922,
+      "skewness": 5.2436,
+      "excess_kurtosis": 28.3155,
+      "q1": 32250.0,
+      "q3": 46750.0,
+      "iqr": 14500.0,
+      "iqr_lower_fence": 10500.0,
+      "iqr_upper_fence": 68500.0,
+      "iqr_outlier_count": 2,
+      "negative_count": 1
+    }
+  }
+}

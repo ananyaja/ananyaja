@@ -58,7 +58,7 @@ def build_synthetic_leads_csv(csv_path: Path) -> None:
 
 
 def main() -> None:
-    samples_dir = Path("samples")
+    samples_dir = Path(__file__).resolve().parent
     samples_dir.mkdir(parents=True, exist_ok=True)
 
     raw_csv = samples_dir / "client_leads_raw.csv"
