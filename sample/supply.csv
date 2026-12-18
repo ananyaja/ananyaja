@@ -1,0 +1,5 @@
+lot_id,grower_name,crop,qty_kg,price_per_kg,region,harvest_date,contact_email
+S01,Kisan Lot A,tomato,400,18,Cuttack,2026-12-18,
+S02,Kisan Lot B,potato,900,14,Puri,2026-12-17,
+S03,Kisan Lot C,onion,0,22,Khordha,2026-12-19,
+S04,Kisan Lot D,tomato,250,19,Cuttack,bad-date,

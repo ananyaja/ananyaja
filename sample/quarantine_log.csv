@@ -1,0 +1,3 @@
+lot_id,grower_name,crop,qty_kg,price_per_kg,region,harvest_date,contact_email,quarantine_reason
+S03,Kisan Lot C,onion,0,22,Khordha,2026-12-19,,non_positive_qty
+S04,Kisan Lot D,tomato,250,19,Cuttack,bad-date,,invalid_harvest_date

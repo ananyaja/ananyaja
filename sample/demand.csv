@@ -1,0 +1,4 @@
+order_id,buyer_name,crop,qty_kg,max_price_per_kg,region,needed_by
+D01,Market Buyer 1,tomato,350,20,Cuttack,2026-12-20
+D02,Market Buyer 2,potato,1000,15,Puri,2026-12-21
+D03,Market Buyer 3,onion,500,20,Cuttack,2026-12-20
